@@ -5,7 +5,8 @@ $ cabal install --only-dependencies
 $ cabal build
 ```
 
-- Run test cases
+- Run test cases (need hspec)
 ```
+$ cabal install hspec
 $ cabal test
 ```
